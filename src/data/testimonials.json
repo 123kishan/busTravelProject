@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Rajesh Kumar",
+    "location": "Chandigarh",
+    "rating": 5,
+    "comment": "Excellent service! The bus was on time and very comfortable. The AC Sleeper seats made the overnight journey to Jammu very pleasant. Highly recommended!"
+  },
+  {
+    "name": "Priya Sharma",
+    "location": "Panchkula",
+    "rating": 5,
+    "comment": "Very professional service. The driver was courteous and the bus was clean. The pickup from Swastik Vihar was very convenient. Will definitely travel again."
+  },
+  {
+    "name": "Amit Singh",
+    "location": "Jammu",
+    "rating": 5,
+    "comment": "Best bus service between Chandigarh and Jammu. Comfortable seats, good AC, and the staff is very helpful. The parcel service is also very reliable."
+  }
+]

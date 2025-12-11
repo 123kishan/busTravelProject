@@ -1,0 +1,43 @@
+[
+  {
+    "id": 1,
+    "from": "Chandigarh",
+    "to": "Jammu",
+    "busType": "AC Sleeper/Chair 2x1",
+    "timing": "8:00 PM",
+    "arrival": "3:00 AM",
+    "duration": "7 hours",
+    "fare": "600 per seat, ₹700 sleeper",
+    "fareNote": "(excluding GST)",
+    "featured": true,
+    "stops": [
+      "Swastik Vihar (Panchkula)",
+      "IT Park",
+      "Housing Board Chandigarh",
+      "Sector 26 Chandigarh",
+      "Tribune Chowk",
+      "Sector 52 Chandigarh Pump",
+      "Verka Mohali",
+      "Nijjar Chowk",
+      "Kharar",
+      "Garhshankar",
+      "Hoshiarpur",
+      "Dasuya",
+      "Mukerian",
+      "Pathankot",
+      "Lakhanpur (Jammu)",
+      "Kathua (J&K)",
+      "Samba (J&K)",
+      "Vijaypur (J&K)",
+      "Jammu Bus Stand"
+    ],
+    "amenities": [
+      "GPS Tracking",
+      "CCTV Cameras",
+      "Mobile Charging Points",
+      "Comfortable Reclining Seats",
+      "Air Conditioning",
+      "Professional Drivers"
+    ]
+  }
+]
